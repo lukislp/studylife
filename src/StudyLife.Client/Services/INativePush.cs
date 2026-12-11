@@ -5,7 +5,7 @@ namespace StudyLife.Client.Services;
 
 /// <summary>
 /// Additive push-channel hook for native app shells (same pattern as INativeAppAuth):
-/// if a native implementation is available (iOS app with the aps-environment entitlement, i.e.
+/// if a native implementation is available (iOS or Mac Catalyst app with the aps-environment entitlement, i.e.
 /// paid signing - see the studylife-app repo), NotificationService hands push registration to the
 /// shell instead of creating a web push subscription; the shell registers the device with the push
 /// relay (api/push/relay-registration). In the browser (NoNativePush) IsAvailable is always false and the existing

@@ -80,7 +80,7 @@ public sealed class PushRelayIdentityProvider : IPushRelayServerInfo, IDisposabl
         NoteRetiredSettings();
         if (!_options.Enabled)
         {
-            _logger.LogInformation("The push relay integration is switched off (PushRelay:Enabled=false): iOS devices receive no notifications from this server.");
+            _logger.LogInformation("The push relay integration is switched off (PushRelay:Enabled=false): Apple devices receive no notifications from this server.");
             return;
         }
 
